@@ -1,0 +1,14 @@
+{
+  "description": "Make agent output plain and direct: output styles, Simplified Technical English verb maps, ISO 24495 plain language, lint pipelines and rubrics. Part of the Arcanum suite of Claude Code plugins.",
+  "name": "plain-language-control",
+  "owner": {
+    "name": "Arcanum suite maintainers"
+  },
+  "plugins": [
+    {
+      "description": "Make agent output plain and direct: output styles, Simplified Technical English verb maps, ISO 24495 plain language, lint pipelines and rubrics.",
+      "name": "plain-language-control",
+      "source": "./plugins/plain-language-control"
+    }
+  ]
+}
