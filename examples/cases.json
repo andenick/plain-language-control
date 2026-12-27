@@ -1,0 +1,14 @@
+[
+  ["deadline", "It is necessary for the vendor to respond within 14 days unless the office is closed.", "The vendor must respond within 14 days unless the office is closed.", ["vendor", "within 14 days", "unless the office is closed"], "within 14 days", "within 40 days"],
+  ["rate", "The applicable rate is set at 2.5% only if the balance exceeds $500.", "The rate is 2.5% only if the balance exceeds $500.", ["only if", "balance exceeds $500"], "exceeds", "is below"],
+  ["negation", "The operator is instructed not to restart until both lights are green.", "The operator is told not to restart until both lights are green.", ["operator", "until both lights are green"], "not ", ""],
+  ["exception", "Access is made available to all staff except temporary contractors.", "All staff except temporary contractors have access.", ["all staff", "except temporary contractors"], "temporary contractors", "contractors"],
+  ["unit", "The sensor should be kept at a distance of at least 12 cm from the panel.", "The sensor should stay at least 12 cm from the panel.", ["at least 12 cm", "panel"], "12 cm", "12 mm"],
+  ["command", "In order to review the changes, please run `git diff --cached` before committing.", "Run `git diff --cached` before committing to review the changes.", ["before committing"], " --cached", ""],
+  ["date", "Applications that are received after 31 May 2026 will be returned.", "Applications received after 31 May 2026 will be returned.", ["after 31 May 2026"], "after", "before"],
+  ["uncertainty", "The estimate may change by up to 3 percentage points after revision.", "After revision, the estimate may change by up to 3 percentage points.", ["may change", "up to 3 percentage points"], "may", "will"],
+  ["range", "It is recommended that teams retain 2 copies for 90 days.", "Teams should retain 2 copies for 90 days.", ["2 copies", "90 days"], "2 copies for 90 days", "90 copies for 2 days"],
+  ["quote", "The signed entry states “pending review” and remains open.", "The signed entry says “pending review” and stays open.", ["signed entry"], "pending review", "reviewed"],
+  ["count", "Each of the 3 reviewers must submit 3 samples.", "Each of 3 reviewers must submit 3 samples.", ["reviewers", "samples"], "3 samples", "samples"],
+  ["scope", "No fee is assessed if the applicant is under 18 and lives in the district.", "No fee applies if the applicant is under 18 and lives in the district.", ["under 18", "and lives in the district"], "and lives in the district", "or lives in the district"]
+]
